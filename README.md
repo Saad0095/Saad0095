@@ -115,6 +115,28 @@ Features:
 
 ---
 
+#### 🧠 [Essence Psychiatry](https://essencepsychiatry.com)
+> Production web platform for a private psychiatry practice in Austin, Texas.
+
+Features:
+- Responsive, patient-focused UI
+- Service & practice overview
+- Appointment and inquiry pathways
+- End-to-end deployment & ongoing hosting management
+
+---
+
+#### 🎥 WatchSpan360
+> Commercial 3D web platform for remote video monitoring and live staff auditing.
+
+Features:
+- Interactive 3D web experience
+- Swiss-modernist brand & UI design
+- Service tiers & monitoring overview
+- Responsive layout across devices
+
+---
+
 #### 💼 Leaders Tax Collection CRM
 
 > Enterprise CRM built using MERN.
@@ -161,4 +183,3 @@ Features:
 <p align="center">
   ⭐ If any of my work is useful to you, consider starring the repo — and if you're hiring or have a project in mind, my inbox is open.
 </p>
-
